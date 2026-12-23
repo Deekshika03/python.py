@@ -96,3 +96,21 @@ Result: The code immediately stops and returns pos (which is 2).
 Why return pos and not return num?
 This is because pos represents the index location where the collision occurred. 
 Because the values within the array act as pointers mapping directly to those indices, the conflicting index is the duplicate number itself."""
+
+
+
+
+"""
+BINARY SEARCH 
+"""
+arr=[1,2,3,4,5,6]
+n=len(arr)
+left=0, right=n-1
+while(l<=r):
+    mid = l+(r-l)//2
+    if arr[mid]==taget:
+        print mid
+    elif arr[mid]>target:
+        l=mid+1
+    else :
+        r=mid-1
