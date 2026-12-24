@@ -147,3 +147,41 @@ class Solution:
         return pointer1                
             
         
+*********************************************************************************************************
+#length of linked list
+
+def len(head):
+  count=0
+  temp=head
+while temp:
+    count+1
+    temp=temp+1
+return count
+
+
+*********************************************************************************************************
+#middle of LL
+
+def middle(self, head):
+  slow=head
+  fast = head
+while fast and fast.next :
+   slow=slow.next
+   fast=fast.next.next
+return slow
+
+*********************************************************************************************************
+# merge two lists
+
+def merge(self,list1,list2):
+    if not list1:
+        return list2
+    if not list2:6
+        return list2
+    if list1.val<list2.val:
+        list1.next=self.merge(list1.next,list2)
+        return list1
+    else:
+        list2.next=self.merge(list1,list2.next)
+        return list2
+        
