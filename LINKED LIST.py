@@ -185,3 +185,17 @@ def merge(self,list1,list2):
         list2.next=self.merge(list1,list2.next)
         return list2
         
+*********************************************************************************************** 141 problem
+Detect Cycle in Linked List
+
+def hascycle(self,head)
+    slow=head 
+    fast= head
+    while fast and fast.next:
+        slow=slow.next
+        fast=fast.next.next
+
+        if slow==fast:
+            return True
+
+    return False
