@@ -14,9 +14,10 @@ class Solution:
 
 
 #traversal
+
+#inorder
 class Solution:
-    def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
-        #inorderTraversal=left->root->right
+    def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:   #inorderTraversal=left->root->right
         ans=[]
         def inorder(node):
             if not node:
@@ -27,7 +28,7 @@ class Solution:
         inorder(root)
         return ans
 
-
+#preorder
 class Solution:
     def preorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
         ans = []
@@ -39,6 +40,8 @@ class Solution:
             preorder(node.right)
         preorder(root)
         return ans
+
+#postorder
 
 class Solution:
     def postorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
@@ -70,4 +73,20 @@ class Solution:
             root.right = build(mid + 1, right)
             return root
         return build(0, len(nums) - 1)   
-        
+
+
+*******************************************************************************************************************
+# maximum depth
+
+class sol:
+def max_depth(self,root):
+    if not root:
+        return 0
+    else:
+        return 1+max(
+            self.max_depth(root.left) ,
+            self.max_depth(root.right)
+        )
+    
+*******************************************************************************************************************
+
